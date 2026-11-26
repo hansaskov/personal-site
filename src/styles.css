@@ -1,5 +1,17 @@
 @import "tailwindcss";
 
+/* Keep the old page on screen until the next one is ready to render, then swap
+   instantly. No animation, so there is no crossfade and no added delay. */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation: none;
+}
+
 @font-face {
   font-family: "Adwaita Sans";
   font-style: normal;
