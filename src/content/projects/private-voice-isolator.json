@@ -1,0 +1,9 @@
+{
+  "title": "Private Voice Isolator",
+  "desc": "Remove background noise from your recordings without uploading them anywhere. I ported Inworld's Voice Isolator to the browser with my own WebGPU and WebAssembly kernels.",
+  "img": "../../media/private-voice-isolator.png",
+  "url": "https://private-voice-isolator.hansaskov1999.workers.dev/",
+  "year": "2026",
+  "badge": "AI",
+  "order": 2
+}
