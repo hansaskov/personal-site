@@ -26,13 +26,12 @@ const [featured, ...rest] = await getSortedProjects();
   description={page.metaDescription}
   prefetchUrls={prefetchUrls}
   hreflang={hreflang}
-  wide
 >
   <PageHeader title={page.title} description={page.description} />
 
-  <div class="@container mt-8 space-y-5">
+  <div class="@container/project-grid mt-8 space-y-5">
     {featured && <ProjectCard project={featured.data} featured />}
-    <div class="grid gap-5 @xl:grid-cols-2">
+    <div class="grid grid-cols-1 gap-5 @xl/project-grid:grid-cols-2">
       {rest.map((project) => <ProjectCard project={project.data} />)}
     </div>
   </div>

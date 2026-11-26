@@ -29,6 +29,9 @@ export const hreflangUrls = (page?: string) => ({
 
 export const getSortedProjects = async (limit?: number) => {
   const projects = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order);
+  // A shared `order` leaves the relative position to file load order, so require each to be unique.
+  const tie = projects.find((project, i) => i > 0 && project.data.order === projects[i - 1].data.order);
+  if (tie) throw new Error(`Project '${tie.id}' shares order ${tie.data.order} with another project; orders must be unique.`);
   return limit ? projects.slice(0, limit) : projects;
 };
 

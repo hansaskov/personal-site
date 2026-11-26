@@ -98,7 +98,7 @@
   --ds-space-section: clamp(2.75rem, 6vw, 4rem);
 
   --ds-sidebar-width: 19rem;
-  --ds-measure-prose: 66ch;
+  --ds-content-width: 52rem;
 }
 
 [data-theme="dark"] {
@@ -157,6 +157,8 @@
 
   --spacing-gutter: var(--ds-space-gutter);
   --spacing-section: var(--ds-space-section);
+
+  --container-content: var(--ds-content-width);
 
   --font-sans:
     "Adwaita Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
@@ -312,6 +314,42 @@
     font-weight: 500;
     line-height: 1.125rem;
     white-space: nowrap;
+  }
+
+  /* Card shell shared by every card. Media sits on the card's inset, so its radius is the card
+     radius minus the border and the inset: the corners stay concentric at any size. Keep the inset
+     equal on all sides (stretch media to the row height rather than centring it). */
+  .card {
+    --card-radius: var(--radius-2xl);
+    --card-inset: --spacing(2);
+    position: relative;
+    padding: var(--card-inset);
+    border: 1px solid var(--ds-color-border-subtle);
+    border-radius: var(--card-radius);
+    background: var(--ds-color-bg-surface);
+    box-shadow: var(--ds-shadow-card);
+    transition:
+      box-shadow 200ms var(--ease-out),
+      border-color 200ms var(--ease-out),
+      translate 200ms var(--ease-out);
+  }
+  @media (hover: hover) {
+    .card:hover {
+      translate: 0 -0.125rem;
+      border-color: var(--ds-color-border-strong);
+      box-shadow: var(--ds-shadow-lift);
+    }
+  }
+  .card:has(a:focus-visible) {
+    outline: 2px solid var(--ds-color-focus);
+    outline-offset: 2px;
+  }
+
+  .card-media {
+    overflow: hidden;
+    border: 1px solid var(--ds-color-border-subtle);
+    border-radius: calc(var(--card-radius) - 1px - var(--card-inset));
+    background: var(--ds-color-bg-subtle);
   }
 
   .skip-link {

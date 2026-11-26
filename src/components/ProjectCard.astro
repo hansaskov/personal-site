@@ -16,21 +16,20 @@ const isGitHub = destination.hostname === "github.com";
 const destinationLabel = isGitHub ? destination.pathname.replace(/^\/|\/$/g, "") : destination.hostname.replace(/^www\./, "");
 
 const imageWidths = featured ? [560, 840, 1120] : [480, 720, 960];
+// Rendered widths: the main column caps at 52rem (--ds-content-width) from a 71rem viewport (+ 19rem sidebar).
+// Featured cards put the image in 3/5 of the row; the rest share a two-column grid.
 const imageSizes = featured
-  ? "(min-width: 80rem) 33rem, (min-width: 64rem) calc(100vw - 23rem), calc(100vw - 2.5rem)"
-  : "(min-width: 80rem) 27rem, (min-width: 64rem) calc(50vw - 11rem), (min-width: 48rem) calc(50vw - 2.5rem), calc(100vw - 2.5rem)";
+  ? "(min-width: 71rem) 28rem, (min-width: 64rem) calc(60vw - 14.5rem), (min-width: 47rem) calc(60vw - 3rem), calc(100vw - 2.5rem)"
+  : "(min-width: 71rem) 23rem, (min-width: 64rem) calc(50vw - 12.5rem), (min-width: 40rem) calc(50vw - 3rem), calc(100vw - 2.5rem)";
 ---
 
 <article
   class:list={[
-    "group relative flex flex-col rounded-2xl border border-line bg-surface p-2 shadow-card",
-    "transition-[box-shadow,border-color,translate] duration-200 ease-out",
-    "hover:-translate-y-0.5 hover:border-line-strong hover:shadow-lift",
-    "has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-(--ds-color-focus)",
-    featured && "@2xl:grid @2xl:grid-cols-[3fr_2fr] @2xl:items-center",
+    "card group flex flex-col",
+    featured && "@2xl:grid @2xl:grid-cols-[3fr_2fr]",
   ]}
 >
-  <div class="aspect-video overflow-hidden rounded-[0.625rem] border border-line bg-subtle">
+  <div class="card-media aspect-video @2xl:self-stretch">
     <Image
       src={img}
       alt=""
@@ -39,17 +38,17 @@ const imageSizes = featured
       format="webp"
       loading={featured ? "eager" : "lazy"}
       fetchpriority={featured ? "high" : "auto"}
-      class="size-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.025]"
+      class="size-full object-cover object-top"
     />
   </div>
 
-  <div class:list={["flex grow flex-col px-3 pt-4 pb-3", featured && "@2xl:px-6 @2xl:py-5"]}>
-    <h2 class:list={["text-balance text-fg", !featured && "t-subheading"]}>
+  <div class:list={["compact-type flex grow flex-col px-3 pt-4 pb-3", featured && "@2xl:self-center @2xl:px-6 @2xl:py-5"]}>
+    <h2 class="t-subheading text-balance text-fg">
       <a
         href={url}
         target={target}
         rel={isExternal ? "noopener noreferrer" : undefined}
-        class="outline-none after:absolute after:inset-0 after:rounded-2xl after:content-['']"
+        class="outline-none after:absolute after:inset-0 after:rounded-(--card-radius) after:content-['']"
       >
         {title}
       </a>
@@ -57,7 +56,7 @@ const imageSizes = featured
 
     {year && <p class="t-caption mt-0.5 text-fg-subtle">{year}</p>}
 
-    <p class:list={["mt-2 text-fg-muted", featured ? "t-body" : "t-body-sm"]}>{desc}</p>
+    <p class="t-body-sm mt-2 text-fg-muted">{desc}</p>
 
     <p class="t-caption mt-auto flex min-w-0 items-center gap-1.5 pt-4 font-medium text-fg-subtle transition-colors group-hover:text-brand-text">
       {isGitHub && (
@@ -91,3 +90,27 @@ const imageSizes = featured
     </p>
   </div>
 </article>
+
+<style>
+  @reference "../styles.css";
+
+  /* Once the project grid is two columns, its cards are too narrow for the regular type scale: the
+     text wraps into extra lines and the card ends up taller than it is wide. Scaling the whole text
+     block by 13/15 (base --pr-fs-300 instead of --pr-fs-500) lets card height follow card width.
+     The featured card uses the same scale so all cards read alike. The em values are the t-* sizes
+     relative to --pr-fs-500. In a single column the cards are wide enough for the regular scale. */
+  @container project-grid (width >= theme(--container-xl)) {
+    .compact-type {
+      font-size: var(--pr-fs-300);
+    }
+    .compact-type .t-subheading {
+      font-size: 1.267em;
+    }
+    .compact-type .t-body-sm {
+      font-size: 0.933em;
+    }
+    .compact-type .t-caption {
+      font-size: 0.867em;
+    }
+  }
+</style>
