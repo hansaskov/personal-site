@@ -12,10 +12,14 @@ export default defineConfig({
     routing: "manual",
   },
   build: {
-    inlineStylesheets: "always",
+    inlineStylesheets: "never",
   },
   vite: {
     plugins: [tailwindcss()],
+    build: {
+      // Inline fonts into the CSS as data URIs so text never reflows on navigation.
+      assetsInlineLimit: (file) => (file.endsWith(".woff2") ? true : undefined),
+    },
     preview: {
       allowedHosts: ["hans.askov.dk"],
     },

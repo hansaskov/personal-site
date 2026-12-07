@@ -15,25 +15,25 @@
 @font-face {
   font-family: "Adwaita Sans";
   font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/fonts/AdwaitaSans-Regular.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: block;
+  src: url("./fonts/AdwaitaSans-Regular.woff2") format("woff2");
 }
 
 @font-face {
   font-family: "Adwaita Sans";
   font-style: italic;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("/fonts/AdwaitaSans-Italic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: block;
+  src: url("./fonts/AdwaitaSans-Italic.woff2") format("woff2");
 }
 
 @font-face {
   font-family: "Nunito Sans";
   font-style: normal;
-  font-weight: 200 1000;
-  font-display: swap;
-  src: url("/fonts/NunitoSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: block;
+  src: url("./fonts/NunitoSans.woff2") format("woff2");
 }
 
 :root {
