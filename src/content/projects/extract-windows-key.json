@@ -1,6 +1,6 @@
 {
   "title": "Extract Windows Key",
-  "desc": "Are you tired of losing your Windows key? Worry not. This program will extract and save your Windows key in a CSV. Works well with a USB stick.",
+  "desc": "Never lose your Windows key again. This program extracts the key and saves it to a CSV. Works well run from a USB stick.",
   "img": "../../media/post_img.webp",
   "url": "https://github.com/hansaskov/extract-windows-key",
   "year": "2023",

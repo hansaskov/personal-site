@@ -1,6 +1,6 @@
 {
   "title": "Ønskelisten",
-  "desc": "A wish list website where you share a list with a link and friends reserve gifts without you seeing which. Built on Cloudflare Workers with Hono and D1, with Google login and no client-side JavaScript.",
+  "desc": "A simplified version of Ønskeskyen. Built on Cloudflare Workers, with Google login and no client-side JavaScript.",
   "img": "../../media/onskelisten.webp",
   "url": "https://onskelisten.hansaskov1999.workers.dev/",
   "badge": "Web App",

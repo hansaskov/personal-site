@@ -1,9 +1,9 @@
 {
   "title": "Hjemmet.net",
-  "desc": "Hjemmet is a website for you and your family to create and share wishlists between each other. I used this project to learn how to do authentication from scratch.",
+  "desc": "A site where families create and share wishlists. I built it to learn authentication from scratch.",
   "img": "../../media/hjemmet.webp",
   "url": "https://hjemmet.net",
   "year": "2024",
-  "badge": "Web Aoo",
+  "badge": "Web App",
   "order": 6
 }

@@ -11,18 +11,18 @@
   "allProjects": "Alle projekter",
   "about": [
     [
-      "Goddag, mit navn er Hans. Jeg identificerer mig som en software udvikler der specialiserer sig i fullstack webudvikling, samt bygge systemer der kan skalere under høj belastning."
+      "Hej, jeg hedder Hans. Jeg er softwareudvikler med speciale i fullstack-webudvikling og systemer, der kan holde til høj belastning."
     ],
     [
-      "Jeg brænder for at reducere kompleksitet og for udvikleroplevelsen. Jeg har prøvet og elsker mange frontend-frameworks som React, Vue og Svelte, men efter min erfaring lider de alle under det samme grundlæggende problem: duplikeret logik mellem frontend og backend. Som fullstack-udvikler tilføjer det meget kompleksitet til ethvert projekt. De fleste moderne frameworks forsøger at løse det ved at bruge JavaScript på både klient og server, så logik som formvalidering kan deles. Det hjælper, men kerneproblemet med duplikeret kode forblir. Løsningen er at droppe klient-JavaScript og flytte staten derhen, hvor den hører hjemme: i URL'en eller som en del af hypermediet. Jeg kan stærkt anbefale at læse ",
-      { "text": "dette indlæg", "href": "https://htmx.org/essays/hateoas/" },
+      "Jeg brænder for at reducere kompleksitet og gøre hverdagen nemmere for udviklere. Jeg har brugt og holder af React, Vue og Svelte, men de deler ét grundlæggende problem: logik, der er duplikeret mellem frontend og backend. De fleste moderne frameworks forsøger at løse det ved at køre JavaScript på både klient og server, så fx formvalidering kan deles. Det hjælper, men den duplikerede state består. Løsningen er at droppe klient-JavaScript og placere staten, hvor den hører hjemme: i URL'en eller i selve hypermediet. Læs mere i ",
+      { "text": "dette essay", "href": "https://htmx.org/essays/hateoas/" },
       " af Carson Gross, skaberen af HTMX."
     ],
     [
-      "Som et simpelt eksempel bruger denne hjemmeside ingen JavaScript og opnår stadig hurtig navigering imellem sider ved brug af moderne browser-API'er som Speculations API. I dag virker det kun i Chrome, men det forventes at komme til Safari og Firefox i fremtiden."
+      "Denne hjemmeside bruger ingen JavaScript, men skifter alligevel side med det samme takket være Speculation Rules API'et. Det virker indtil videre kun i Chrome, men Safari og Firefox forventes at følge efter."
     ],
     [
-      "Lige nu søger jeg en backend- eller fullstack-stilling, Hvis det er den slags team, du bygger, er de velkommen til at kontakte mig via ",
+      "Jeg søger en backend- eller fullstack-stilling, hvor ingeniørkvalitet og omkostningsbevidsthed vægtes højt. Lyder det som jeres team, så skriv til mig på ",
       { "text": "hans@askov.dk", "href": "mailto:hans@askov.dk" },
       "."
     ]
