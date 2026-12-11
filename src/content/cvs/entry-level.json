@@ -1,0 +1,138 @@
+{
+  "slug": "entry-level",
+  "locale": "da",
+  "title": "Softwareudvikler",
+  "intro": "Civilingeniør i softwareudvikling med erfaring i fullstack webudvikling, data og robotteknologi fra både studiejob og fuldtidsstilling. Jeg lærer hurtigt, tager ansvar for mine opgaver og trives i teams, hvor vi hjælper hinanden med at levere.",
+  "skills": [
+    "Python",
+    "TypeScript",
+    "React",
+    "SQL",
+    "PostgreSQL",
+    "Java",
+    "C++",
+    "Git",
+    "Docker",
+    "AWS",
+    "Azure",
+    "CI/CD",
+    "Big Data",
+    "Maskinlæring",
+    "PLC"
+  ],
+  "experiences": [
+    {
+      "company": "TriVision A/S",
+      "year": "februar 2024 - maj 2026",
+      "duration": "2 år 4 måneder",
+      "img": "../../media/trivision_logo.jpg",
+      "roles": [
+        {
+          "title": "Softwareingeniør",
+          "year": "august 2025 - maj 2026",
+          "duration": "10 måneder",
+          "location": "Odense",
+          "description": "Lead developer på Production Intelligence V4, en SaaS-platform der behandler 420M+ produkter om året og viser dem i live dashboards for fabriksejere. Her reducerede mit arbejde loadingtider med −95%, hvilket løste det største smertepunkt hos kunderne. Jeg satte også løsningen i drift i AWS med Docker."
+        },
+        {
+          "title": "Studerende softwareudvikler",
+          "year": "februar 2024 - august 2025",
+          "duration": "1 år 7 måneder",
+          "location": "Odense",
+          "description": "Designede og byggede prototypen af den næste generation af Production Intelligence. Her flyttede jeg data til et nyt format, hvilket senere sænkede lagringsomkostningerne med 92%."
+        }
+      ]
+    },
+    {
+      "company": "Novo Nordisk A/S",
+      "year": "september 2022 - februar 2023",
+      "duration": "6 måneder",
+      "img": "../../media/novo_nordisk_logo.jpg",
+      "roles": [
+        {
+          "title": "Studentermedhjælper, bachelorprojekt",
+          "year": "september 2022 - februar 2023",
+          "duration": "6 måneder",
+          "location": "Hillerød",
+          "description": "Byggede sammen med en studiekammerat et Python-værktøj, der laver syntetiske træningsdata. Dataene brugte vi til at træne AI-modeller, der finder emner i en kasse, så en robot kan sortere dem. Projektet blev senere brugt af forskere på SDU."
+        }
+      ]
+    },
+    {
+      "company": "EFFIMAT",
+      "year": "februar 2022 - februar 2023",
+      "duration": "1 år 1 måned",
+      "img": "../../media/effimat_logo.jpg",
+      "roles": [
+        {
+          "title": "Studentermedhjælper",
+          "year": "juni 2022 - februar 2023",
+          "duration": "9 måneder",
+          "location": "Odense",
+          "description": "Indsamlede og analyserede data fra IoT-enheder som del af et større udviklerteam. Byggede på baggrund af dataene en webapplikation med dashboards."
+        },
+        {
+          "title": "Praktikant, robotteknologi",
+          "year": "februar 2022 - juni 2022",
+          "duration": "5 måneder",
+          "location": "Odense",
+          "description": "Programmerede PLC'er i Structured Text og hjalp med at opdatere skærmbillederne til EFFIMATs automatiske lagermaskiner."
+        }
+      ]
+    },
+    {
+      "company": "Syddansk Universitet",
+      "year": "maj 2021 - juni 2021",
+      "duration": "2 måneder",
+      "img": "../../media/sdu_logo.jpg",
+      "roles": [
+        {
+          "title": "Instruktor i matematik",
+          "year": "maj 2021 - juni 2021",
+          "duration": "2 måneder",
+          "location": "Odense",
+          "description": "Underviste gymnasieelever i matematik A, hvor jeg formidlede komplekse begreber på en enkel måde."
+        }
+      ]
+    },
+    {
+      "company": "Coloplast",
+      "year": "januar 2019 - juli 2019",
+      "duration": "7 måneder",
+      "img": "../../media/coloplast_logo.png",
+      "roles": [
+        {
+          "title": "Maskinoperatør",
+          "year": "januar 2019 - juli 2019",
+          "duration": "7 måneder",
+          "location": "Danmark",
+          "description": "Arbejdede som maskinoperatør i mit sabbatår, hvor jeg var ansvarlig for at betjene produktionslinjen, der coatede katetre."
+        }
+      ]
+    }
+  ],
+  "educations": [
+    {
+      "company": "Syddansk Universitet",
+      "year": "2019 - 2025",
+      "duration": "5 år 5 måneder",
+      "img": "../../media/sdu_logo.jpg",
+      "roles": [
+        {
+          "title": "Civilingeniør i Software Engineering, MSc Eng",
+          "year": "2023 - 2025",
+          "duration": "2 år",
+          "location": "Odense",
+          "description": "På kandidaten arbejdede jeg med webtjenester, Docker, AWS, Microsoft Azure, DevOps, cybersikkerhed og big data, primært i projektgrupper, hvor planlægning, vidensdeling og fælles ansvar var afgørende."
+        },
+        {
+          "title": "Diplomingeniør i robotteknologi, BEng",
+          "year": "2019 - 2023",
+          "duration": "3 år 5 måneder",
+          "location": "Odense",
+          "description": "Gav mig et stærkt fundament i programmering, matematik og statistik gennem mange gruppeprojekter. Her programmerede jeg blandt andet en UR5-robot til at gribe og kaste tennisbolde."
+        }
+      ]
+    }
+  ]
+}
