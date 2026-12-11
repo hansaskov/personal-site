@@ -77,19 +77,19 @@
     {
       "company": "University of Southern Denmark",
       "year": "2019 - 2025",
-      "duration": "5 years 5 months",
+      "duration": "5 years 11 months",
       "img": "../../media/sdu_logo.jpg",
       "roles": [
         {
           "title": "MSc in Software Engineering",
-          "year": "2023 - 2025",
-          "duration": "2 years",
+          "year": "August 2023 - June 2025",
+          "duration": "1 year 11 months",
           "location": "Odense",
           "description": "Through robotics I was introduced to web development and haven't looked back since. During my master's I worked with Docker, Kubernetes, AWS, Microsoft Azure, Infrastructure as Code, DevOps, CI/CD, cybersecurity, data security, and big data, mainly in project groups where planning, knowledge sharing, and shared responsibility were essential."
         },
         {
           "title": "BEng in Robotics",
-          "year": "2019 - 2023",
+          "year": "August 2019 - January 2023",
           "duration": "3 years 5 months",
           "location": "Odense",
           "description": "Found my passion for software and mathematics through my studies. Programmed a UR5 robot arm to detect, grasp, and throw objects with collision-aware motion planning."

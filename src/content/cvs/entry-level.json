@@ -115,19 +115,19 @@
     {
       "company": "Syddansk Universitet",
       "year": "2019 - 2025",
-      "duration": "5 år 5 måneder",
+      "duration": "5 år 11 måneder",
       "img": "../../media/sdu_logo.jpg",
       "roles": [
         {
           "title": "Civilingeniør i Software Engineering, MSc Eng",
-          "year": "2023 - 2025",
-          "duration": "2 år",
+          "year": "august 2023 - juni 2025",
+          "duration": "1 år 11 måneder",
           "location": "Odense",
           "description": "På kandidaten arbejdede jeg med webtjenester, Docker, AWS, Microsoft Azure, DevOps, cybersikkerhed og big data, primært i projektgrupper, hvor planlægning, vidensdeling og fælles ansvar var afgørende."
         },
         {
           "title": "Diplomingeniør i robotteknologi, BEng",
-          "year": "2019 - 2023",
+          "year": "august 2019 - januar 2023",
           "duration": "3 år 5 måneder",
           "location": "Odense",
           "description": "Gav mig et stærkt fundament i programmering, matematik og statistik gennem mange gruppeprojekter. Her programmerede jeg blandt andet en UR5-robot til at gribe og kaste tennisbolde."

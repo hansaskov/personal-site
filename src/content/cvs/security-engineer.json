@@ -76,19 +76,19 @@
     {
       "company": "Syddansk Universitet",
       "year": "2019 - 2025",
-      "duration": "5 år 5 måneder",
+      "duration": "5 år 11 måneder",
       "img": "../../media/sdu_logo.jpg",
       "roles": [
         {
           "title": "Civilingeniør i Software Engineering, MSc Eng",
-          "year": "2023 - 2025",
-          "duration": "2 år",
+          "year": "august 2023 - juni 2025",
+          "duration": "1 år 11 måneder",
           "location": "Odense",
           "description": "På kandidaten arbejdede jeg med cybersikkerhed, datasikkerhed, GDPR, trusselsvurdering, sikkerhedsarkitektur og systempålidelighed, primært i projektgrupper, hvor planlægning, vidensdeling og fælles ansvar var afgørende. Mit speciale handlede om fejltolerant indsamling af metrikker og service management i distribuerede produktionssystemer, så driften kan overvåges, selv når dele af systemet fejler."
         },
         {
           "title": "Diplomingeniør i robotteknologi, BEng",
-          "year": "2019 - 2023",
+          "year": "august 2019 - januar 2023",
           "duration": "3 år 5 måneder",
           "location": "Odense",
           "description": "Bred teknisk base i programmering, digital interfacing, signalbehandling og reguleringsteknik, hvor teknisk dokumentation var en fast del af semesterprojekterne. Programmerede en UR5-robotarm til at detektere, gribe og kaste objekter med kollisionsbevidst bevægelsesplanlægning."
